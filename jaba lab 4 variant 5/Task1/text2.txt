@@ -1,0 +1,2 @@
+Python and Java are both popular languages; "Java" uses streams for files!
+Data processing and reading files is essential in programming.

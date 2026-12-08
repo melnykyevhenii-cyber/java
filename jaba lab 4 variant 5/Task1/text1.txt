@@ -1,0 +1,2 @@
+Java is a popular programming language: object-oriented, cross-platform; "secure"!
+Streams and files in Java allow reading and writing data efficiently.
