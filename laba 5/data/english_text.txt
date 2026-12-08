@@ -1,0 +1,4 @@
+Java collections provide dynamic data structures for storing and manipulating groups of objects.
+Java developers use HashMap to store key-value pairs and count word frequencies quickly.
+In this text, Java and java are treated as different words because case matters.
+Collections in Java include List, Set, Queue, and Map interfaces.
